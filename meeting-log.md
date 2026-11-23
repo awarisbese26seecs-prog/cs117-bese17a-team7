@@ -1,2 +1,3 @@
 - 11-11-2026 |Ali Waris, Hooria Mansoor,Lubna Hanif,Umber Fatima, Ayesha Imran , Umer Qayyum (all present)|Roles assigned
 - 13-11-2026 |Ali Waris, Hooria Mansoor,Lubna Hanif,Umber Fatima, Ayesha Imran , Umer Qayyum (all present)|Track chosen:Student Support program
+- 23-11-2026 | Ali Waris, Hooria Mansoor, Lubna Hanif, Umber Fatima, Ayesha Imran, Umer Qayyum (all present) | Decided to work on Hostel Management System   
